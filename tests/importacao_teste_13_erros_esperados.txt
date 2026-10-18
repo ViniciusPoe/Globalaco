@@ -1,0 +1,8 @@
+isso nao e um produto
+10 ProdutoInexistente 2"
+0 Niple 1"
+-5 Luva 2"
+Niple
+10 Niple 8"
+apenas texto sem numero
+10 Cotovelo 90 2"

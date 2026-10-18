@@ -1,0 +1,59 @@
+# ── Ambiente e credenciais ─────────────────────────────────────────────
+.env
+db_config.py
+
+# ── Python ────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# ── Build / distribuição (PyInstaller) ────────────────────────────────
+build/
+dist/
+dist.zip
+*.spec
+
+# ── Logs ──────────────────────────────────────────────────────────────
+*.log
+
+# ── Arquivos temporários ──────────────────────────────────────────────
+*.bmp
+*.tmp
+
+# ── IDE / editor ──────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Claude Code ───────────────────────────────────────────────────────
+.claude/
+
+# ── Projeto antigo (legado) ───────────────────────────────────────────
+build.bat
+Espelho/
+Espelho.rar
+Espelho.zip
+cotacoes/
+main_original.py
+migrate_to_mysql.py
+global_aco.db
+
+# ── Banco de dados local ──────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Relatórios gerados ────────────────────────────────────────────────
+RELATORIO_REVISAO_PRE_DEPLOY.md
+
+# ── Backups e dumps (contêm dados reais de clientes) ─────────────────
+backup_*.sql
+*.dump
+*.bak
+
+# ── Variantes de .env ────────────────────────────────────────────────
+.env.*
+!.env.example
